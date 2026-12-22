@@ -27,7 +27,7 @@ $$ Lₙ = n\hbar= \frac{n·h}{2\pi}, n = 1, 2, 3, … $$
 
 - Si assorbe o emette energia solo passando da un'orbita a un'altra, e il fotone ha energia uguale alla differenza: $h\nu = |E_i − E_f|$. Se $E_i − E_f > 0$ c'è emissione, se $< 0$ assorbimento.
 
-Il modello nasce anche dagli studi di Balmer (1885) sull'emissione dell'idrogeno: lo spettro non è continuo ma discreto, a frequenze precise. Alcune righe seguono la serie
+Il modello nasce anche grazie agli studi di Balmer (1885) sull'emissione dell'idrogeno: lo spettro non è continuo ma discreto, a frequenze precise. Alcune righe seguono la serie
 
 $$\nu = cR(\frac{1}{4} − \frac{1}{n^2}), n = 3, 4, 5, … (Balmer) $$
 
