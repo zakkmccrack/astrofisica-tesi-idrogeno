@@ -17,7 +17,10 @@ Fino all'inizio del '900 si pensava che lo spazio interstellare fosse vuoto. Nel
 
 ### Struttura atomica, fisica dell'atomo, modello quantistico
 
-Bohr, con l'obiettivo di spiegare la stabilità degli atomi, propose questo modello:
+Nello studio del funzionamento interno degli atomi la meccanica classica si ferma.
+Secono il modello di Rutherford (modello planetario), dove al centro c'è un nucleo piccolissimo denso e carico (+) e gli elettroni gli gravitano attorno (-), un atomo avrebbe vita brevissima e irradierebbe in maniera continuo sullo spettro. In aggiunta a livello atomico vale il principio di indeterminazione di Heisenberg e la natura ondulatoria della materia (de Broglie): l'elettrone non segue un'orbita fissa, ma si distribuisce in regioni di probabilità chiamate orbitali.
+
+Bohr, quindi, con l'obiettivo di spiegare la stabilità degli atomi e lo spettro discreto, propose questo modello:
 
 - Gli elettroni ruotano attorno al nucleo solo su orbite precise, stazionarie, sulle quali non emettono energia.
 - Su queste orbite il moto segue la meccanica classica (che non vale nei passaggi tra orbite).
@@ -25,6 +28,9 @@ Bohr, con l'obiettivo di spiegare la stabilità degli atomi, propose questo mode
 - Le orbite stazionarie hanno momento angolare quantizzato:
 
 $$ Lₙ = n\hbar= \frac{n·h}{2\pi}, n = 1, 2, 3, … $$
+
+Questo modello però continua a violare il principio di indeterminazione di Heisenberg, ed è con Schrödinger e l'idea di un modello basato su un'onda e delle regioni di probabilità che finalmente abbiamo un'idea chiara dell'atomo.
+
 Nelle prossime formule (come in questa precedente) vedremo usati i **numeri quantici**,  quantità che descrivon i possibili stati del sistema. Per specificare in maniera completa lo stato dell'elettrone in un atomo di idrogeno abbiamo bisogno di tutto il set di numeri quantici:
 
 - $n$ = il numero quantico principale che rappresenta il numero di orbitale
@@ -32,7 +38,8 @@ Nelle prossime formule (come in questa precedente) vedremo usati i **numeri quan
 - $m$ = numero quantico magnetico, indica la posizione nello spazio che assume l'orbitale. Vale $-l < m < l$
 - $m_s$ = numero quantico magnetico di spin, il verso di rotazione dell'elettrone intorno al proprio asse.
 
-Il modello nasce anche grazie agli studi di Balmer (1885) sull'emissione dell'idrogeno: lo spettro non è continuo ma discreto, a frequenze precise. Durante il suo studio, trovò una formula empirica che riproduceva le righe del visibile:
+Una base importante al modello di Bohr venne dagli studi di Balmer (1885) sull'emissione dell'idrogeno: durante il suo studio, trovò una formula empirica che riproduceva le righe del visibile:
+
 $$ \lambda=B\,\dfrac{n^2}{n^2-4}, \text{ con } B\simeq364.6 $$
 
 In seguito fu riscritta da Rydberg e la inseriamo insieme alle altre serie relative a specifiche tipologie di luce/radiazione:
@@ -47,7 +54,13 @@ con $R_H = 109677.576 cm^{-1}$ la costante di Rydberg per l'idrogeno e $R=R_\inf
 
 $$ \nu_{mn} = cR(\frac{1}{m^2} − \frac{1}{n^2}), m = 1, 2, 3, …, n = m+1, m+2, … $$
 
-Un elettrone sull'n-esima orbita ha energia $Eₙ = −\frac{13.6}{n^2}eV$. Questi $E_n$ sono gli autovalori dell'operatore hamiltoniano nell'equazione di Schrödinger $\hat{H}\psi(r,\theta,\varphi) = E\psi(r,\theta,\varphi)$, la cui soluzione è:
+Un elettrone sull'n-esima orbita ha energia $Eₙ = −\frac{13.6}{n^2}eV$, pari alla somma dell'energia cinetica e del potenziale columbiano tra il protone e l'elettrone.
+Si parte dall'eguaglianza tra queste due forze e dalla quantizzazione del momento angolare, dalla quale ricaviamo $v, r_n$ e  sostituiamo.
+
+$$\frac{m_e}{v_n^{2}} = \frac{e^2}{r_n} \implies m_e v_n^{2} = \frac{e^2}{r_n}$$
+$$ E_n = −[\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2]· \frac{1}{n^2} Eₙ \approx −\frac{13.6}{n^2}eV$$
+
+Questi $E_n$ sono gli autovalori dell'operatore hamiltoniano nell'equazione di Schrödinger $\hat{H}\psi(r,\theta,\varphi) = E\psi(r,\theta,\varphi)$, la cui soluzione è:
 
 $$ \psi_{nlm}(r,\theta,\varphi) = R_{nl}(r)·Y_l^m(\theta,\varphi) $$
 
@@ -56,8 +69,6 @@ $$ \psi_{nlm}(r,\theta,\varphi) = R_{nl}(r)·Y_l^m(\theta,\varphi) $$
 
 Vincoli sui numeri quantici, per n fissato: $0 ≤ l ≤ n−1 e −l ≤ m ≤ +l$.
 Per ogni l ci sono $2l+1$ stati degeneri (stessa energia); per ogni n ce ne sono $n^2$ ($2n^2$ con lo spin). L'energia è
-
-$$ E_n = −[\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2]· \frac{1}{n^2} Eₙ \approx −\frac{13.6}{n^2}eV$$
 
 Le transizioni elettroniche descrivono il passaggio tra stati $E_m$ ed $E_n$.
 Einstein identificò tre processi $(m > n, E_m > E_n)$:
