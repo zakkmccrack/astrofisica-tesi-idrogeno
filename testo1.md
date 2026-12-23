@@ -15,7 +15,7 @@ L'idrogeno è l'elemento più semplice, abbondante e antico. Il protone compare 
 
 Fino all'inizio del '900 si pensava che lo spazio interstellare fosse vuoto. Nel 1904 Hartmann, osservando δ Orionis (binaria spettroscopica), notò che le righe del CaII (e NaI) restavano ferme, senza lo spostamento Doppler periodico delle righe stellari, e avevano velocità radiali diverse da quelle della stella. Non potevano quindi appartenere alla stella osservata. Nel 1930 Trumpler scoprì la polvere interstellare e si iniziò a parlare di ISM (interstellar medium), insieme di gas e polveri che riempie lo spazio tra le stelle. L'ISM è per $\approx 99$% gas e $\approx 1$% polveri; del gas, $\approx 90$% è idrogeno. L'idrogeno si presenta come ionizzato (HII), neutro (HI), molecolare ($H_2$). Ogni forma ha un proprio meccanismo di emissione e una propria firma osservativa.
 
-### Struttura atomica, fisica dell'atomo, modello quantistico
+### Struttura atomica, fisica B≃364.6 nmdell'atomo, modello quantistico
 
 Nello studio del funzionamento interno degli atomi la meccanica classica si ferma.
 Secono il modello di Rutherford (modello planetario), dove al centro c'è un nucleo piccolissimo denso e carico (+) e gli elettroni gli gravitano attorno (-), un atomo avrebbe vita brevissima e irradierebbe in maniera continuo sullo spettro. In aggiunta a livello atomico vale il principio di indeterminazione di Heisenberg e la natura ondulatoria della materia (de Broglie): l'elettrone non segue un'orbita fissa, ma si distribuisce in regioni di probabilità chiamate orbitali.
@@ -33,48 +33,60 @@ Questo modello però continua a violare il principio di indeterminazione di Heis
 
 Nelle prossime formule (come in questa precedente) vedremo usati i **numeri quantici**,  quantità che descrivon i possibili stati del sistema. Per specificare in maniera completa lo stato dell'elettrone in un atomo di idrogeno abbiamo bisogno di tutto il set di numeri quantici:
 
-- $n$ = il numero quantico principale che rappresenta il numero di orbitale
-- $l$ = il numero quantico azimutale o momento angolare orbitale quantico che descrive la forma dell'orbitale. Vale $0 < l < n-1$
-- $m$ = numero quantico magnetico, indica la posizione nello spazio che assume l'orbitale. Vale $-l < m < l$
-- $m_s$ = numero quantico magnetico di spin, il verso di rotazione dell'elettrone intorno al proprio asse.
+- $n$ = il numero quantico principale che rappresenta il livello energetico
+- $l$ = il numero quantico azimutale o momento angolare orbitale quantico che descrive la forma dell'orbitale. Vale $0 \leq l \leq n-1$
+- $m$ = numero quantico magnetico, indica la posizione nello spazio che assume l'orbitale. Vale $-l \leq m \leq  l$
+- $m_s$ = numero quantico magnetico di spin, proiezione momento angolare intrinseco.
 
 Una base importante al modello di Bohr venne dagli studi di Balmer (1885) sull'emissione dell'idrogeno: durante il suo studio, trovò una formula empirica che riproduceva le righe del visibile:
 
-$$ \lambda=B\,\dfrac{n^2}{n^2-4}, \text{ con } B\simeq364.6 $$
+$$ \lambda=B\,\dfrac{n^2}{n^2-4}, \text{ con } B\simeq364.6 nm $$
 
 In seguito fu riscritta da Rydberg e la inseriamo insieme alle altre serie relative a specifiche tipologie di luce/radiazione:
 
 - Lyman (UV): $\nu = cR(1 − \frac{1}{n^2}), n = 2, 3, 4, …$
-- Balmer (Visibile): $\nu = cR_H(\frac{1}{4} − \frac{1}{n^2}), n = 3, 4, 5, … $
+- Balmer (Visibile): $\nu = cR(\frac{1}{4} − \frac{1}{n^2}), n = 3, 4, 5, … $
 - Paschen (IR): $\nu = cR(\frac{1}{9} − \frac{1}{n^2}), n = 4, 5, 6, …$
-- Brackett (FIR): $\nu = cR(\frac{1}{16} − \frac{1}{n^2}), n = 5, 6, 7, …$
-- Pfund (FIR): $\nu = cR(\frac{1}{25} − \frac{1}{n^2}), n = 6, 7, 8, …$
+- Brackett (IR): $\nu = cR(\frac{1}{16} − \frac{1}{n^2}), n = 5, 6, 7, …$
+- Pfund (IR): $\nu = cR(\frac{1}{25} − \frac{1}{n^2}), n = 6, 7, 8, …$
 
 con $R_H = 109677.576 cm^{-1}$ la costante di Rydberg per l'idrogeno e $R=R_\infty=109737.316\ \text{cm}^{-1}$, riassumibili in un'unica formula:
 
 $$ \nu_{mn} = cR(\frac{1}{m^2} − \frac{1}{n^2}), m = 1, 2, 3, …, n = m+1, m+2, … $$
 
 Un elettrone sull'n-esima orbita ha energia $Eₙ = −\frac{13.6}{n^2}eV$, pari alla somma dell'energia cinetica e del potenziale columbiano tra il protone e l'elettrone.
-Si parte dall'eguaglianza tra queste due forze e dalla quantizzazione del momento angolare, dalla quale ricaviamo $v, r_n$ e  sostituiamo.
 
-$$\frac{m_e}{v_n^{2}} = \frac{e^2}{r_n} \implies m_e v_n^{2} = \frac{e^2}{r_n}$$
-$$ E_n = −[\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2]· \frac{1}{n^2} Eₙ \approx −\frac{13.6}{n^2}eV$$
+$$E_n = \frac{1}{2}m_ev^2_{n} - \frac{e^2}{4 \pi\varepsilon_0 r_n }$$
+
+Per ora la nostra equazione dipende da $v$ ed $r$, vogliamo trovarli.
+Si parte dall'eguaglianza tra queste due forze dove l'attrazione coulombiana fa da forza centripeta:
+
+$$\frac{m_ev_n^{2}}{r_n} = \frac{e^2}{4 \pi\varepsilon_0 r_n^{2}} \implies m_e v_n^{2} = \frac{e^2}{4 \pi\varepsilon_0 r_n}$$
+
+Dall'equazione di quantizzazione del momento angolare ($m_evr = n\hbar$) si ricava $v = \frac{n\hbar}{m_er_n}$ che inserita nell'equazione precedente da:
+
+$$r_n = \frac{4\pi\varepsilon_0\hbar^2}{m_e e^2}n^2 = a_0n^2 $$
+
+dove $a_0 \simeq 0.529\text{Å}$ è il raggio di Bohr
+Quindi, riprendendo l'equazione di partenza dell'energia totale $E_n$ e sostituendo $r_n$ e $m_e v_n^2$ già sostituita abbiamo:
+$$ E_n = −\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2
+· \frac{1}{n^2} \approx −\frac{13.6}{n^2}eV$$
 
 Questi $E_n$ sono gli autovalori dell'operatore hamiltoniano nell'equazione di Schrödinger $\hat{H}\psi(r,\theta,\varphi) = E\psi(r,\theta,\varphi)$, la cui soluzione è:
 
 $$ \psi_{nlm}(r,\theta,\varphi) = R_{nl}(r)·Y_l^m(\theta,\varphi) $$
 
-- $R_{nl}(r) = \frac{R_{nl}(r)}{r}$: parte radiale. Da questa ricaviamo $P(r)=r^2|R_{nl}|^2=|u_{nl}|^2$ che descrive la probabilità di trovare l'elettrone in funzione della distanza dal nucleo.
+- $R_{nl}(r) = \frac{u_{nl}(r)}{r}$: parte radiale. Da questa ricaviamo $P(r)=r^2|R_{nl}|^2=|u_{nl}|^2$ che descrive la probabilità di trovare l'elettrone in funzione della distanza dal nucleo.
 - $Y_l^m(\theta,\varphi)$: parte angolare (armoniche sferiche), dipende da l e m, che determinano forma e orientazione spaziale degli orbitali.
 
-Vincoli sui numeri quantici, per n fissato: $0 ≤ l ≤ n−1 e −l ≤ m ≤ +l$.
-Per ogni l ci sono $2l+1$ stati degeneri (stessa energia); per ogni n ce ne sono $n^2$ ($2n^2$ con lo spin). L'energia è
+Vincoli sui numeri quantici, per n fissato: $0 ≤ l ≤ n−1 \text{ e } −l ≤ m ≤ +l$.
+Per ogni l ci sono $2l+1$ stati degeneri (stessa energia); per ogni n ce ne sono $n^2$ ($2n^2$ con lo spin).
 
 Le transizioni elettroniche descrivono il passaggio tra stati $E_m$ ed $E_n$.
 Einstein identificò tre processi $(m > n, E_m > E_n)$:
 
 - **Emissione spontanea:** l'elettrone in Eₘ si diseccita ed emette un fotone $h\nu = E_m − E_n$. Il coefficiente $A_{mn} [s^{-1}]$ è la probabilità per unità di tempo; il tempo di vita medio è $t = 1/A_{mn}$.
-- **Emissione stimolata:** un fotone incidente induce la diseccitazione, con emissione di un fotone di pari energia e fase. Coefficiente $B_{mn} \rho_{mn} [s^{-1}]$, con $\rho$ densità di energia di radiazione per unità di frequenza.
+- **Emissione stimolata:** un fotone incidente induce la diseccitazione, con emissione di un fotone di pari energia e fase. Coefficiente $B_{mn} \rho_{mn} [s^{-1}]$, con $\rho$ densità media di fotoni del sistema.
 - **Assorbimento:** l'elettrone passa da $E_n$ a $E_m$ assorbendo un fotone $h\nu = E_m − E_n$. Coefficiente $B_{nm} \rho_{mn}$.
 
 Regole di selezione (approssimazione di dipolo elettrico):
@@ -84,7 +96,7 @@ $$ \Delta l = \pm 1, \Delta m = 0, \pm1, \Delta n \text{ qualsiasi} $$
 L'elettrone si comporta come un dipolo magnetico perchè ha un momento angolare intrinseco (spin, $s = \frac{1}{2}$, $m_s = \pm\frac{1}{2}$). Questo porta alla struttura fine (accoppiamento spin-orbita più correzioni relativistiche) e, per l'interazione col momento magnetico del protone, alla struttura iperfine. Nello stato fondamentale l'iperfine toglie la degenerazione: spin paralleli = tripletto F = 1 (energia maggiore), spin antiparalleli = singoletto F = 0(energia minore, più favorito). La differenza è
 
 $$ \Delta E = (\frac{4}{3})·g_p·(\frac{m_e}{m_p})·α^4·m_ec^2 \approx 5.88·10^{-6} eV $$
-che corrisponde a un fotone con $$ \nu = \frac{\Delta E}{h} = 1420 MHz = \lambda \approx 21 cm $$
+che corrisponde a un fotone con $$ \nu \simeq \frac{\Delta E}{h} = 1420 MHz = \ = \frac{c}{\nu} \simeq 21 cm $$
 
 ## Mezzo interstellare
 
