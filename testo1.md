@@ -15,7 +15,7 @@ L'idrogeno è l'elemento più semplice, abbondante e antico. Il protone compare 
 
 Fino all'inizio del '900 si pensava che lo spazio interstellare fosse vuoto. Nel 1904 Hartmann, osservando δ Orionis (binaria spettroscopica), notò che le righe del CaII (e NaI) restavano ferme, senza lo spostamento Doppler periodico delle righe stellari, e avevano velocità radiali diverse da quelle della stella. Non potevano quindi appartenere alla stella osservata. Nel 1930 Trumpler scoprì la polvere interstellare e si iniziò a parlare di ISM (interstellar medium), insieme di gas e polveri che riempie lo spazio tra le stelle. L'ISM è per $\approx 99$% gas e $\approx 1$% polveri; del gas, $\approx 90$% è idrogeno. L'idrogeno si presenta come ionizzato (HII), neutro (HI), molecolare ($H_2$). Ogni forma ha un proprio meccanismo di emissione e una propria firma osservativa.
 
-### Struttura atomica, fisica B≃364.6 nmdell'atomo, modello quantistico
+### Struttura atomica, fisica dell'atomo, modello quantistico
 
 Nello studio del funzionamento interno degli atomi la meccanica classica si ferma.
 Secono il modello di Rutherford (modello planetario), dove al centro c'è un nucleo piccolissimo denso e carico (+) e gli elettroni gli gravitano attorno (-), un atomo avrebbe vita brevissima e irradierebbe in maniera continuo sullo spettro. In aggiunta a livello atomico vale il principio di indeterminazione di Heisenberg e la natura ondulatoria della materia (de Broglie): l'elettrone non segue un'orbita fissa, ma si distribuisce in regioni di probabilità chiamate orbitali.
@@ -100,12 +100,19 @@ che corrisponde a un fotone con $$ \nu \simeq \frac{\Delta E}{h} = 1420 MHz = \ 
 
 ## Mezzo interstellare
 
-Come detto in precedenza, l'idrogeno si trova in tre diverse forme nell'universo, per questo è utile fare una classificazione in base al tipo. Abbiamo Idrogeno Neutro HI, Ionizzato HII, Molecolare $H_2$. Il mezzo interstellare (ISM) può essere diviso in 4 categorie in distinte:
+Come detto in precedenza, l'idrogeno si trova in tre diverse forme nell'universo, per questo è utile fare una classificazione in base al tipo. Abbiamo Idrogeno Neutro HI, Ionizzato HII, Molecolare $H_2$. Il mezzo interstellare (ISM) può essere diviso in 6 categorie in distinte:
 
-- **HIM** (Hot Ionized Medium) Caretterizzato dalla presenza di Idrogeno Ionizato HII a temperature elevate $T = 10^6-10^7 \text{K}$ con densità tipiche $n_H = 10^{-3}-10^{-2}$ cm $^{-3}$. Queste regioni si trovano nelle galassie ellittiche, nel bulge e nel disco delle galassie a spirale. Le temperature sono conseguenza di esplosioni di supernove. Si può osservare in raggi X e righe di assorbimento..
-- **WIM** (Warm Ionized Medium) Vi è ancora Idrogeno Ionizzato HII e temperature di circa $T = 10^4 \text{K}$ e densità $ n_H = 1-10^{-3}$ cm $^{-3}$. Si trovano in zone limitrofe a stelle massicce e calde, come stelle del tipo O e B. Queste stelle emettono moltissimo nell'UV, quindi sono in grado di Ionizzare l'idrogeno. Sono presenti anche intorno ai nuclei galattici.
-- **WNM** (Warm Neutral Medium) Caratterizzato dalla presenza di Idrogeno Neutro HI a temperature di circa $T = 5000 - 10^4 \text{K}$ con densità $n_H = 0.1-1$ cm $^{-3}$. Queste zone si trovano tutt'intorno alle galassie e vengono rilevate principalmente grazie all'emissione dell'idrogeno neutro a 1420MHz.
-- **CNM** (Cold Neutral Medium) Composto prevalentemente da Idrogeno Neutro. $T = 50-100\text{K}$ con densità $n_H = 1-10$ cm $^{-3}$
+- **Nubi Molecolari** Data la loro elevata temperatura e densità, queste zone permettonola formazione di idrogeno molecolare e regioni HII. Le temperature viaggiano tra $T = 10-20 \text{K}$ e la densità $n_H = 10^2-10^6$ cm$^{-3}$
+
+- **CNM** (Cold Neutral Medium) Composto prevalentemente da Idrogeno Neutro. $T = 50-100\text{K}$ con densità $n_H = 20-50$ cm$^{-3}$
+
+- **WNM** (Warm Neutral Medium) Caratterizzato dalla presenza di Idrogeno Neutro HI a temperature di circa $T = 6000–10000 \text{K}$ con densità $n_H = 0.25000-0.5$ cm$^{-3}$. Queste zone si trovano tutt'intorno alle galassie e vengono rilevate principalmente grazie all'emissione dell'idrogeno neutro a 1420MHz.
+
+- **WIM** (Warm Ionized Medium) Vi è ancora Idrogeno Ionizzato HII e temperature di circa $T = 8000\text{K}$ e densità $ n_H = 0.2–0.5$ cm$^{-3}$. Si trovano in zone limitrofe a stelle massicce e calde, come stelle del tipo O e B. Queste stelle emettono moltissimo nell'UV, quindi sono in grado di Ionizzare l'idrogeno. Sono presenti anche intorno ai nuclei galattici.
+
+-  **Ragioni HII** Regioni dove c'è la presenza di idrogeno ionizzato, tipicamente si trova in zone delle nubi molecolari dove, a causa di recente formazione stellare, vi è del gas parzialmente ionizzato. Queste zone sono caratterizzate da una temperatura di circa $ T=8000 \text{K}$	ed una densità di $n_H =10^2–10^4$ cm$^{-3}$
+
+- **HIM** (Hot Ionized Medium) Caretterizzato dalla presenza di Idrogeno Ionizato HII a temperature elevate $T = 10^6-10^7 \text{K}$ con densità tipiche $n_H = 10^{-4}-10^{-2}$ cm$^{-3}$. Queste regioni si trovano nelle galassie ellittiche, nel bulge e nel disco delle galassie a spirale. Le temperature sono conseguenza di esplosioni di supernove. Si può osservare in raggi X e righe di assorbimento
 
 ### Idrogeno Neutro
 
