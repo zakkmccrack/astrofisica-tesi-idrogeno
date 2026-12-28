@@ -50,7 +50,7 @@ Un elettrone sull'n-esima orbita ha energia $Eₙ = −\frac{13.6}{n^2}eV$, pari
 
 $$E_n = \frac{1}{2}m_ev^2_{n} - \frac{e^2}{4 \pi\varepsilon_0 r_n }$$
 
-Qui $m_e$ ed $e$ sono massa e carica dell'elettrone, $\varepsilon_0$ la permittività del vuoto e $\hbar=h 2\pi$. Restano incognite $v_n$ e $r_n$.
+Qui $m_e$ ed $e$ sono massa e carica dell'elettrone, $\varepsilon_0$ la permittività del vuoto e $\hbar=h/2\pi$. Restano incognite $v_n$ e $r_n$.
 Si parte dall'eguaglianza tra queste due forze dove l'attrazione coulombiana fa da forza centripeta:
 
 $$\frac{m_ev_n^{2}}{r_n} = \frac{e^2}{4 \pi\varepsilon_0 r_n^{2}} \implies m_e v_n^{2} = \frac{e^2}{4 \pi\varepsilon_0 r_n}$$
@@ -91,7 +91,7 @@ Einstein identificò tre processi $(m > n, E_m > E_n)$:
 - **Assorbimento:** l'elettrone passa da $E_n$ a $E_m$ assorbendo un fotone $h\nu = E_m − E_n$. Coefficiente $B_{nm} \rho_{mn}$.
 
 Regole di selezione (approssimazione di dipolo elettrico):
-$$ \Delta l = \pm 1 \qquad \Delta m = 0 \qquad \pm1 \qquad \Delta n \text{ qualsiasi} \qquad \Delta m_s = 0 $$
+$$ \Delta l = \pm 1 \qquad \Delta m_l = 0 \pm1 \qquad \Delta n \text{ qualsiasi} \qquad \Delta m_s = 0 $$
 
 Le transizioni che le violano sono "proibite" ma non impossibili: hanno coefficienti A molto bassi.
 
