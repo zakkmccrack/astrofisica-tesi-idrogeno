@@ -18,29 +18,12 @@ Fino all'inizio del '900 si pensava che lo spazio interstellare fosse vuoto. Nel
 ### Struttura atomica, fisica dell'atomo, modello quantistico
 
 Nello studio del funzionamento interno degli atomi la meccanica classica si ferma.
-Secono il modello di Rutherford (modello planetario), dove al centro c'è un nucleo piccolissimo denso e carico (+) e gli elettroni gli gravitano attorno (-), un atomo avrebbe vita brevissima e irradierebbe in maniera continuo sullo spettro. In aggiunta a livello atomico vale il principio di indeterminazione di Heisenberg e la natura ondulatoria della materia (de Broglie): l'elettrone non segue un'orbita fissa, ma si distribuisce in regioni di probabilità chiamate orbitali.
+Nel modello di Rutherford (modello planetario) al centro abbiamo un nucleo piccolissimo denso e carico (+) e gli elettroni gli gravitano attorno (-). Secondo l'elettrodinamica classica, però, una carica accelerata irradia portando l'elettrone a perdere energia con continuità, portandolo ad avere una vita brevissima.
+L'atomo quindi non sarebbe stabile ed emetterebbe uno spettro continuo.
 
-Bohr, quindi, con l'obiettivo di spiegare la stabilità degli atomi e lo spettro discreto, propose questo modello:
+Balmer (1885), studiando l'atomo d'idrogeno, trovò una formula empirica che riproduceva le righe del visibile:
 
-- Gli elettroni ruotano attorno al nucleo solo su orbite precise, stazionarie, sulle quali non emettono energia.
-- Su queste orbite il moto segue la meccanica classica (che non vale nei passaggi tra orbite).
-- Si assorbe o emette energia solo passando da un'orbita a un'altra, e il fotone ha energia uguale alla differenza: $h\nu = |E_i − E_f|$. Se $E_i − E_f > 0$ c'è emissione, se $< 0$ assorbimento.
-- Le orbite stazionarie hanno momento angolare quantizzato:
-
-$$ Lₙ = n\hbar= \frac{n·h}{2\pi}, n = 1, 2, 3, … $$
-
-Questo modello però continua a violare il principio di indeterminazione di Heisenberg, ed è con Schrödinger e l'idea di un modello basato su un'onda e delle regioni di probabilità che finalmente abbiamo un'idea chiara dell'atomo.
-
-Nelle prossime formule (come in questa precedente) vedremo usati i **numeri quantici**,  quantità che descrivon i possibili stati del sistema. Per specificare in maniera completa lo stato dell'elettrone in un atomo di idrogeno abbiamo bisogno di tutto il set di numeri quantici:
-
-- $n$ = il numero quantico principale che rappresenta il livello energetico
-- $l$ = il numero quantico azimutale o momento angolare orbitale quantico che descrive la forma dell'orbitale. Vale $0 \leq l \leq n-1$
-- $m$ = numero quantico magnetico, indica la posizione nello spazio che assume l'orbitale. Vale $-l \leq m \leq  l$
-- $m_s$ = numero quantico magnetico di spin, proiezione momento angolare intrinseco.
-
-Una base importante al modello di Bohr venne dagli studi di Balmer (1885) sull'emissione dell'idrogeno: durante il suo studio, trovò una formula empirica che riproduceva le righe del visibile:
-
-$$ \lambda=B\,\dfrac{n^2}{n^2-4}, \text{ con } B\simeq364.6 nm $$
+$$ \lambda=B\,\dfrac{n^2}{n^2-4}, \qquad n = 3,4,5,... \qquad B\simeq364.6 nm $$
 
 In seguito fu riscritta da Rydberg e la inseriamo insieme alle altre serie relative a specifiche tipologie di luce/radiazione:
 
@@ -52,13 +35,22 @@ In seguito fu riscritta da Rydberg e la inseriamo insieme alle altre serie relat
 
 con $R_H = 109677.576 cm^{-1}$ la costante di Rydberg per l'idrogeno e $R=R_\infty=109737.316\ \text{cm}^{-1}$, riassumibili in un'unica formula:
 
-$$ \nu_{mn} = cR(\frac{1}{m^2} − \frac{1}{n^2}), m = 1, 2, 3, …, n = m+1, m+2, … $$
+$$ \nu_{mn} = cR_H(\frac{1}{m^2} − \frac{1}{n^2}), \qquad  m = 1, 2, 3, …, \qquad n = m+1, m+2, … $$
+
+Bohr, quindi, con l'obiettivo di spiegare la stabilità degli atomi e lo spettro discreto, propose questo modello:
+
+- Gli elettroni ruotano attorno al nucleo solo su orbite precise, stazionarie, sulle quali non emettono energia.
+- Su queste orbite il moto segue la meccanica classica (che non vale nei passaggi tra orbite).
+- Si assorbe o emette energia solo passando da un'orbita a un'altra, e il fotone ha energia uguale alla differenza: $h\nu = |E_i − E_f|$. Se $E_i − E_f > 0$ c'è emissione, se $< 0$ assorbimento.
+- Le orbite stazionarie hanno momento angolare quantizzato:
+
+$$ Lₙ = n\hbar= \frac{n·h}{2\pi} \qquad n = 1, 2, 3, … $$
 
 Un elettrone sull'n-esima orbita ha energia $Eₙ = −\frac{13.6}{n^2}eV$, pari alla somma dell'energia cinetica e del potenziale columbiano tra il protone e l'elettrone.
 
 $$E_n = \frac{1}{2}m_ev^2_{n} - \frac{e^2}{4 \pi\varepsilon_0 r_n }$$
 
-Per ora la nostra equazione dipende da $v$ ed $r$, vogliamo trovarli.
+Qui $m_e$ ed $e$ sono massa e carica dell'elettrone, $\varepsilon_0$ la permittività del vuoto e $\hbar=h 2\pi$. Restano incognite $v_n$ e $r_n$.
 Si parte dall'eguaglianza tra queste due forze dove l'attrazione coulombiana fa da forza centripeta:
 
 $$\frac{m_ev_n^{2}}{r_n} = \frac{e^2}{4 \pi\varepsilon_0 r_n^{2}} \implies m_e v_n^{2} = \frac{e^2}{4 \pi\varepsilon_0 r_n}$$
@@ -69,19 +61,28 @@ $$r_n = \frac{4\pi\varepsilon_0\hbar^2}{m_e e^2}n^2 = a_0n^2 $$
 
 dove $a_0 \simeq 0.529\text{Å}$ è il raggio di Bohr
 Quindi, riprendendo l'equazione di partenza dell'energia totale $E_n$ e sostituendo $r_n$ e $m_e v_n^2$ già sostituita abbiamo:
-$$ E_n = −\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2
-· \frac{1}{n^2} \approx −\frac{13.6}{n^2}eV$$
+$$ E_n = -\frac{e^2}{8\pi\varepsilon_0 r_n}= −\frac{m_e}{2\hbar^2}·(\frac{e^2}{4\pi\varepsilon _0})^2
+· \frac{1}{n^2} \simeq −\frac{13.6}{n^2}eV$$
 
-Questi $E_n$ sono gli autovalori dell'operatore hamiltoniano nell'equazione di Schrödinger $\hat{H}\psi(r,\theta,\varphi) = E\psi(r,\theta,\varphi)$, la cui soluzione è:
+Questo modello aveva un problema. Continua a violare il principio di indeterminazione di Heisenberg, ed è con Schrödinger e l'idea di un modello basato su un'onda e delle regioni di probabilità che finalmente abbiamo un'idea chiara dell'atomo.
 
-$$ \psi_{nlm}(r,\theta,\varphi) = R_{nl}(r)·Y_l^m(\theta,\varphi) $$
+L'equazione di Schrödinger è $\hat{H}\psi(r,\theta,\varphi) = E\psi(r,\theta,\varphi)$, dove $\hat{H}$ è l'operatore hamiltoniano. I suoi autovalori coincidono con gli $E_n$ di Bohr e le autofunzioni sono:
+
+$$ \psi_{nlm}(r,\theta,\varphi) = R_{nl}(r)·Y_l^{m_l}(\theta,\varphi) $$
 
 - $R_{nl}(r) = \frac{u_{nl}(r)}{r}$: parte radiale. Da questa ricaviamo $P(r)=r^2|R_{nl}|^2=|u_{nl}|^2$ che descrive la probabilità di trovare l'elettrone in funzione della distanza dal nucleo.
 - $Y_l^m(\theta,\varphi)$: parte angolare (armoniche sferiche), dipende da l e m, che determinano forma e orientazione spaziale degli orbitali.
 
-Vincoli sui numeri quantici, per n fissato: $0 ≤ l ≤ n−1 \text{ e } −l ≤ m ≤ +l$.
-Per ogni l ci sono $2l+1$ stati degeneri (stessa energia); per ogni n ce ne sono $n^2$ ($2n^2$ con lo spin).
+Lo stato è quindi specificato da quattro **numeri quantici**,  quantità che descrivon i possibili stati del sistema:
 
+- $n$ = il numero quantico principale che rappresenta il livello energetico
+- $l$ = il numero quantico azimutale o momento angolare orbitale quantico che descrive la forma dell'orbitale. Vale $0 \leq l \leq n-1$
+- $m_l$ = numero quantico magnetico, indica la posizione nello spazio che assume l'orbitale. Vale $-l \leq m \leq  l$
+- $m_s$ = numero quantico magnetico di spin, proiezione momento angolare intrinseco.
+
+Per ogni l ci sono $2l+1$ stati degeneri, valori di $m_l$ (stessa energia); per ogni n ci sono $n^2$ stati degeneri ($2n^2$ con lo spin).
+
+Stabiliti i livelli, dobbiamo capire come avviene il passaggio di stato.
 Le transizioni elettroniche descrivono il passaggio tra stati $E_m$ ed $E_n$.
 Einstein identificò tre processi $(m > n, E_m > E_n)$:
 
@@ -90,10 +91,12 @@ Einstein identificò tre processi $(m > n, E_m > E_n)$:
 - **Assorbimento:** l'elettrone passa da $E_n$ a $E_m$ assorbendo un fotone $h\nu = E_m − E_n$. Coefficiente $B_{nm} \rho_{mn}$.
 
 Regole di selezione (approssimazione di dipolo elettrico):
-$$ \Delta l = \pm 1, \Delta m = 0, \pm1, \Delta n \text{ qualsiasi} $$
-(e $\Delta m_s = 0$ per lo spin). Le transizioni che le violano sono "proibite" ma non impossibili: hanno coefficienti A molto bassi.
+$$ \Delta l = \pm 1 \qquad \Delta m = 0 \qquad \pm1 \qquad \Delta n \text{ qualsiasi} \qquad \Delta m_s = 0 $$
 
-L'elettrone si comporta come un dipolo magnetico perchè ha un momento angolare intrinseco (spin, $s = \frac{1}{2}$, $m_s = \pm\frac{1}{2}$). Questo porta alla struttura fine (accoppiamento spin-orbita più correzioni relativistiche) e, per l'interazione col momento magnetico del protone, alla struttura iperfine. Nello stato fondamentale l'iperfine toglie la degenerazione: spin paralleli = tripletto F = 1 (energia maggiore), spin antiparalleli = singoletto F = 0(energia minore, più favorito). La differenza è
+Le transizioni che le violano sono "proibite" ma non impossibili: hanno coefficienti A molto bassi.
+
+L'elettrone si comporta come un dipolo magnetico perchè ha un momento angolare intrinseco (spin, $s = \frac{1}{2}$, $m_s = \pm\frac{1}{2}$). Questo porta alla struttura fine (accoppiamento spin-orbita più correzioni relativistiche) e, per l'interazione col momento magnetico del protone, alla struttura iperfine.
+Nello stato fondamentale l'iperfine separa due livelli: spin paralleli = tripletto F = 1 (energia maggiore), spin antiparalleli = singoletto F = 0(energia minore, più favorito). La differenza è
 
 $$ \Delta E = (\frac{4}{3})·g_p·(\frac{m_e}{m_p})·α^4·m_ec^2 \approx 5.88·10^{-6} eV $$
 che corrisponde a un fotone con $$ \nu \simeq \frac{\Delta E}{h} = 1420 MHz = \ = \frac{c}{\nu} \simeq 21 cm $$
@@ -102,15 +105,15 @@ che corrisponde a un fotone con $$ \nu \simeq \frac{\Delta E}{h} = 1420 MHz = \ 
 
 Come detto in precedenza, l'idrogeno si trova in tre diverse forme nell'universo, per questo è utile fare una classificazione in base al tipo. Abbiamo Idrogeno Neutro HI, Ionizzato HII, Molecolare $H_2$. Il mezzo interstellare (ISM) può essere diviso in 6 categorie in distinte:
 
-- **Nubi Molecolari** Data la loro elevata temperatura e densità, queste zone permettonola formazione di idrogeno molecolare e regioni HII. Le temperature viaggiano tra $T = 10-20 \text{K}$ e la densità $n_H = 10^2-10^6$ cm$^{-3}$
+- **Nubi Molecolari** Data la loro bassa temperatura e la loro alta densità, queste zone permettonola formazione di idrogeno molecolare e regioni HII. Le temperature viaggiano tra $T = 10-20 \text{K}$ e la densità $n_H = 10^2-10^6$ cm$^{-3}$
 
 - **CNM** (Cold Neutral Medium) Composto prevalentemente da Idrogeno Neutro. $T = 50-100\text{K}$ con densità $n_H = 20-50$ cm$^{-3}$
 
 - **WNM** (Warm Neutral Medium) Caratterizzato dalla presenza di Idrogeno Neutro HI a temperature di circa $T = 6000–10000 \text{K}$ con densità $n_H = 0.25000-0.5$ cm$^{-3}$. Queste zone si trovano tutt'intorno alle galassie e vengono rilevate principalmente grazie all'emissione dell'idrogeno neutro a 1420MHz.
 
-- **WIM** (Warm Ionized Medium) Vi è ancora Idrogeno Ionizzato HII e temperature di circa $T = 8000\text{K}$ e densità $ n_H = 0.2–0.5$ cm$^{-3}$. Si trovano in zone limitrofe a stelle massicce e calde, come stelle del tipo O e B. Queste stelle emettono moltissimo nell'UV, quindi sono in grado di Ionizzare l'idrogeno. Sono presenti anche intorno ai nuclei galattici.
+- **WIM** (Warm Ionized Medium) Vi è ancora Idrogeno Ionizzato HII e temperature di circa $T = 8000\text{K}$ e densità $ n_H = 0.2–0.5$ cm$^{-3}$.
 
--  **Ragioni HII** Regioni dove c'è la presenza di idrogeno ionizzato, tipicamente si trova in zone delle nubi molecolari dove, a causa di recente formazione stellare, vi è del gas parzialmente ionizzato. Queste zone sono caratterizzate da una temperatura di circa $ T=8000 \text{K}$	ed una densità di $n_H =10^2–10^4$ cm$^{-3}$
+-  **Ragioni HII** Regioni dove c'è la presenza di idrogeno ionizzato, tipicamente si trova in zone delle nubi molecolari dove, a causa di recente formazione stellare, vi è del gas quasi completamente ionizzato. Queste zone sono caratterizzate da una temperatura di circa $ T=8000 \text{K}$ ed una densità di $n_H =10^2–10^4$ cm$^{-3}$. Si trovano in zone limitrofe a stelle massicce e calde, come stelle O-B. Queste stelle emettono moltissimo nell'UV, quindi sono in grado di Ionizzare l'idrogeno. Sono presenti anche intorno ai nuclei galattici.
 
 - **HIM** (Hot Ionized Medium) Caretterizzato dalla presenza di Idrogeno Ionizato HII a temperature elevate $T = 10^6-10^7 \text{K}$ con densità tipiche $n_H = 10^{-4}-10^{-2}$ cm$^{-3}$. Queste regioni si trovano nelle galassie ellittiche, nel bulge e nel disco delle galassie a spirale. Le temperature sono conseguenza di esplosioni di supernove. Si può osservare in raggi X e righe di assorbimento
 
